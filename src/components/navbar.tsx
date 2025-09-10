@@ -21,21 +21,21 @@ export default function Navbar(): JSX.Element {
           <Link href="/" className="opacity-80 hover:opacity-100">
             Home
           </Link>
-          <a
+          <Link
             href="/api/posts"
             className="opacity-80 hover:opacity-100"
             title="Raw posts API"
           >
             API
-          </a>
-          <a
+          </Link>
+          <Link
             href="https://nextjs.org/docs"
             target="_blank"
             rel="noopener noreferrer"
             className="opacity-80 hover:opacity-100"
           >
             Docs
-          </a>
+          </Link>
         </nav>
       </div>
     </header>
